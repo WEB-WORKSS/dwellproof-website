@@ -8,18 +8,18 @@ All in `src/config.json`; the site leaves anything blank off rather than inventi
 
 | Field | Status |
 |---|---|
-| **Founder or CEO** | Not given yet. The team sections show only the company email. Add a name and title (and a LinkedIn URL, photo or short bio if wanted) to `founders`; it then appears on the home page, About (`#team`), the footer and the structured data. A title containing "Founder" makes the footer say "Founded in 2026 by …"; any other title makes it say "Led by …". |
+| **Team** | Saad Sholagberu, **CEO** (as you gave it on 21 Dec 2026, not "Founder"). Shown on the home page, About (`#team`) and the footer ("Led by Saad Sholagberu, CEO."); the structured data lists Saad Sholagberu as an employee with the job title CEO, not as a founder. Add a LinkedIn URL, photo or short bio in `src/config.json` if wanted. |
 | Legal name, registration country | Blank. Terms has no governing-law clause until the country is set. |
 | Address | Blank. |
 | Company LinkedIn | Blank. The concept lists a LinkedIn page that could not be verified. |
-| Form endpoint | Blank, so the contact form opens a pre-filled email to `hello@dwellproof.site`. `infra/contact-form/` has an optional Lambda + SES handler. |
+| Form endpoint | Blank, so the contact form opens a pre-filled email to `saad@dwellproof.site`. `infra/contact-form/` has an optional Lambda + SES handler. |
 
 ## Name and domain
 
 | Item | Status |
 |---|---|
 | **Domain** | `dwellproof.site`. It was **available** on 20 Dec 2026 at US$1.98 for the first year, and is **not** in your Spaceship account. Nothing was bought. `dwellproof.top` (US$1.60) and `getdwellproof.site` were also available. If you choose another, change `domain` and `email` in `src/config.json` and rebuild. |
-| **Business email** | `hello@dwellproof.site`, a placeholder until you choose one. It needs the domain and a mailbox or forwarding. |
+| **Business email** | `saad@dwellproof.site`, chosen by you on 21 Dec 2026. It only works once `dwellproof.site` is registered and a mailbox or forwarding is set up on it. |
 | Name conflict | The concept's check found no company called Dwellproof; the nearest names were DwellWatch and Dwell Ledger. Run a web and CAC name search before registering the company. |
 
 ## Positioning choices made on the site
